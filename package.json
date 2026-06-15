@@ -1,0 +1,12 @@
+{
+  "name": "vajani-site",
+  "version": "1.0.0",
+  "description": "Sitio web responsive de Vajani con carrusel, galería y formulario de contacto.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "author": "Vajani",
+  "license": "MIT"
+}

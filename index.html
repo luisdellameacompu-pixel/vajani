@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vajani | Moda con estilo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark">V</span>
+        <div>
+          <p class="brand-name">Vajani</p>
+          <p class="brand-tag">Moda Urbana y Chic</p>
+        </div>
+      </div>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-navigation">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="sr-only">Abrir menú</span>
+      </button>
+      <nav id="main-navigation" class="main-nav" aria-label="Navegación principal">
+        <a href="#coleccion">Colección</a>
+        <a href="#productos">Productos</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Nueva colección</span>
+          <h1>Vajani: tu estilo, tu identidad.</h1>
+          <p>Ropa urbana, cómoda y con personalidad para cada momento del día, desde el café hasta la noche.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#productos">Ver productos</a>
+            <a class="btn btn-secondary" href="#contacto">Contáctanos</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="card highlight-card">
+            <p class="card-title">Edición limitada</p>
+            <p>Descubre piezas exclusivas con acabados premium y una paleta de colores moderna.</p>
+          </div>
+          <div class="visual-box" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="coleccion" class="section section-split">
+      <div class="container split-grid">
+        <div>
+          <h2>Descubre la colección</h2>
+          <p>Encuentra outfits para cualquier plan: día en la ciudad, eventos especiales o un look casual con actitud.</p>
+        </div>
+        <div class="feature-cards">
+          <article class="feature-card">
+            <h3>Casual</h3>
+            <p>Prendas cómodas para usar todos los días con mucho estilo.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Formales</h3>
+            <p>Looks elegantes que te ayudan a destacar en cada ocasión.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Accesorios</h3>
+            <p>Completá tu outfit con detalles pensados para cada temporada.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="productos" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Productos destacados</span>
+          <h2>Carousel de looks</h2>
+        </div>
+        <div class="carousel" data-carousel>
+          <button class="carousel-control prev" type="button" aria-label="Anterior producto">&larr;</button>
+          <div class="carousel-track-wrapper">
+            <div class="carousel-track">
+              <article class="product-card">
+                <img class="product-image" src="https://images.unsplash.com/photo-1521334884684-d80222895322?auto=format&fit=crop&w=700&q=80" alt="Set athleisure Vajani" loading="lazy" />
+                <h3>Set athleisure</h3>
+                <p>Comodidad con estilo para actividades urbanas y planes casuales.</p>
+              </article>
+              <article class="product-card">
+                <img class="product-image" src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=700&q=80" alt="Vestido midi Vajani" loading="lazy" />
+                <h3>Vestido midi</h3>
+                <p>Silhouette moderna y colores suaves para combinar con tus accesorios favoritos.</p>
+              </article>
+              <article class="product-card">
+                <img class="product-image" src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=700&q=80" alt="Blazer oversize Vajani" loading="lazy" />
+                <h3>Blazer oversize</h3>
+                <p>Una pieza versátil para estilizar desde jeans hasta vestidos.</p>
+              </article>
+              <article class="product-card">
+                <img class="product-image" src="https://images.unsplash.com/photo-1495121605193-b116b5b9c5b2?auto=format&fit=crop&w=700&q=80" alt="Chamarra premium Vajani" loading="lazy" />
+                <h3>Chamarra premium</h3>
+                <p>Materiales de alto desempeño y detalles cuidados para cada estación.</p>
+              </article>
+            </div>
+          </div>
+          <button class="carousel-control next" type="button" aria-label="Siguiente producto">&rarr;</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="section gallery-section">
+      <div class="container gallery-grid">
+        <div class="gallery-preview" id="gallery-preview">
+          <img id="gallery-main" src="https://images.unsplash.com/photo-1521334884684-d80222895322?auto=format&fit=crop&w=900&q=80" alt="Look destacado Vajani" loading="lazy" />
+          <div class="zoom-hint">Haz clic para acercar</div>
+        </div>
+        <div class="gallery-thumbs" role="tablist" aria-label="Galería de productos">
+          <button class="thumb active" type="button" data-src="https://images.unsplash.com/photo-1521334884684-d80222895322?auto=format&fit=crop&w=900&q=80" aria-label="Ver look athleisure"><img src="https://images.unsplash.com/photo-1521334884684-d80222895322?auto=format&fit=crop&w=240&q=80" alt="Look athleisure" loading="lazy" /></button>
+          <button class="thumb" type="button" data-src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80" aria-label="Ver look vestido"><img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=240&q=80" alt="Look vestido" loading="lazy" /></button>
+          <button class="thumb" type="button" data-src="https://images.unsplash.com/photo-1495121605193-b116b5b9c5b2?auto=format&fit=crop&w=900&q=80" aria-label="Ver look casual"><img src="https://images.unsplash.com/photo-1495121605193-b116b5b9c5b2?auto=format&fit=crop&w=240&q=80" alt="Look casual" loading="lazy" /></button>
+          <button class="thumb" type="button" data-src="https://images.unsplash.com/photo-1495121605193-b116b5b9c5b2?auto=format&fit=crop&w=900&q=80" aria-label="Ver look formal"><img src="https://images.unsplash.com/photo-1495121605193-b116b5b9c5b2?auto=format&fit=crop&w=240&q=80" alt="Look formal" loading="lazy" /></button>
+        </div>
+        <div class="gallery-copy">
+          <h2>Galería con zoom</h2>
+          <p>Explora texturas, cortes y acabados en cada foto. Haz clic sobre la imagen para verla de cerca y apreciar los detalles.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section contact-section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="eyebrow">Escríbenos</span>
+          <h2>Contacto y soporte</h2>
+          <p>Déjanos tus datos y un mensaje. Te responderemos pronto con asesoría personalizada y disponibilidad de tallas.</p>
+          <ul class="contact-details">
+            <li>Email: <a href="mailto:contacto@vajani.com">contacto@vajani.com</a></li>
+            <li>Teléfono: <a href="tel:+521234567890">+52 123 456 7890</a></li>
+          </ul>
+        </div>
+        <form id="contact-form" class="contact-form">
+          <label for="name">Nombre</label>
+          <input id="name" name="name" type="text" placeholder="Tu nombre" required />
+
+          <label for="email">Correo electrónico</label>
+          <input id="email" name="email" type="email" placeholder="ejemplo@correo.com" />
+
+          <label for="phone">Celular</label>
+          <input id="phone" name="phone" type="tel" placeholder="+52 123 456 7890" />
+
+          <label for="message">Mensaje</label>
+          <textarea id="message" name="message" rows="5" placeholder="Cuéntanos qué necesitas" required></textarea>
+
+          <p class="form-note">Ingresa correo o celular, además de nombre y mensaje.</p>
+          <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">Vajani</p>
+        <p>Moda consciente con diseños hechos para tu estilo diario.</p>
+      </div>
+      <div class="footer-links">
+        <p>Enlaces útiles</p>
+        <a href="#coleccion">Colección</a>
+        <a href="#productos">Productos</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <div class="footer-contact">
+        <p>Contacto</p>
+        <a href="mailto:contacto@vajani.com">contacto@vajani.com</a>
+        <a href="tel:+521234567890">+52 123 456 7890</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 Vajani. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const navToggle = document.querySelector('.nav-toggle');
+      const mainNav = document.getElementById('main-navigation');
+      navToggle.addEventListener('click', function () {
+        const expanded = this.getAttribute('aria-expanded') === 'true';
+        this.setAttribute('aria-expanded', String(!expanded));
+        mainNav.classList.toggle('open');
+      });
+
+      const carousel = document.querySelector('[data-carousel]');
+      const track = carousel.querySelector('.carousel-track');
+      const slides = Array.from(track.children);
+      const prevButton = carousel.querySelector('.carousel-control.prev');
+      const nextButton = carousel.querySelector('.carousel-control.next');
+      let currentIndex = 0;
+
+      function updateCarousel() {
+        const slideWidth = slides[0].getBoundingClientRect().width;
+        track.style.transform = `translateX(-${slideWidth * currentIndex}px)`;
+      }
+
+      prevButton.addEventListener('click', function () {
+        currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+        updateCarousel();
+      });
+
+      nextButton.addEventListener('click', function () {
+        currentIndex = (currentIndex + 1) % slides.length;
+        updateCarousel();
+      });
+
+      window.addEventListener('resize', updateCarousel);
+
+      const galleryPreview = document.getElementById('gallery-preview');
+      const galleryMain = document.getElementById('gallery-main');
+      const thumbs = document.querySelectorAll('.thumb');
+      thumbs.forEach((thumb) => {
+        thumb.addEventListener('click', function () {
+          thumbs.forEach((button) => button.classList.remove('active'));
+          this.classList.add('active');
+          galleryMain.src = this.dataset.src;
+          galleryMain.alt = this.querySelector('img').alt;
+        });
+      });
+
+      galleryPreview.addEventListener('click', function () {
+        galleryPreview.classList.toggle('zoomed');
+      });
+
+      const contactForm = document.getElementById('contact-form');
+      contactForm.addEventListener('submit', function (event) {
+        const email = contactForm.email.value.trim();
+        const phone = contactForm.phone.value.trim();
+        if (!email && !phone) {
+          event.preventDefault();
+          alert('Por favor ingresa correo o celular antes de enviar el formulario.');
+          return;
+        }
+        alert('Gracias por tu mensaje. Te contactaremos pronto.');
+        contactForm.reset();
+        event.preventDefault();
+      });
+    });
+  </script>
+</body>
+</html>
